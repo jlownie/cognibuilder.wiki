@@ -60,6 +60,7 @@ Expand functionality
 TBD
 * Interactive stuff specific to an activity goes into modules
 * I/O interfaces go into interfaces
+* Need to separate backend, GUI, modules
 
 ## Modules
 
@@ -70,6 +71,28 @@ Modules appear in the following places:
 - A list of modules that you see when choosing to start one
 - The documentation
 
+## GUI
+
+Functionality required from the GUI library and the platform
+- Simple I/O
+  - Text and audio out
+  - Keyboard and button presses in
+- Persistence
+  - Of configuration
+  - Activity records
+  - Modules
+Useful functionality (might not be available on all platforms)
+- Asynchronous communication between GUI and processes
+- Midi
+  - Receive events
+- Display staves and scores
+
 # Testing
 
 Start it up, see if it runs
+
+# Unresolved issues, decisions to be made
+- Need to investigate displaying a score
+- Run this on Android?
+- How are modules developed, distributed and installed
+  - People are going to want to be able to choose which they have available
