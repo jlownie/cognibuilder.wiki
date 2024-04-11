@@ -45,6 +45,11 @@ Expand functionality
 - Do interactive stuff
   - Allow you to choose parameters or start with certain parameters
   - Present stimulus
+    - Randomly generated
+      - Potentially with uneven distribution of probabilities
+    - Potentially influenced by past performance
+      - Focus on trouble areas
+      - Automatically increase difficulty
   - Give feedback on response
   - Change feedback after a certain time period
   - Run for a certain time or a certain number of cycles  - 
