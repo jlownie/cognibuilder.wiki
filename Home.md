@@ -57,8 +57,11 @@ Expand functionality
 - Track activity
   - Activities performed
   - Results
-- Present reports
+- Present progress
+  - Reports
   - Graphs of activity
+  - Goals (must be set somehow)
+  - Reminders?
 
 # Architecture
 
@@ -75,6 +78,14 @@ Modules appear in the following places:
 - The modules dir
 - A list of modules that you see when choosing to start one
 - The documentation
+
+Modules expose these properties:
+- Name and description
+- Activities
+- Platforms supported
+
+Modules have some internal properties:
+- Past performance data (used for generating feedback)
 
 ## GUI
 
